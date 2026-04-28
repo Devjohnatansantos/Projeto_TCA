@@ -1,0 +1,13 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_blocker","order":4,"path":"objects/obj_blocker/obj_blocker.yy",},
+    {"name":"obj_button_next","order":5,"path":"objects/obj_button_next/obj_button_next.yy",},
+    {"name":"obj_piece2","order":1,"path":"objects/obj_piece2/obj_piece2.yy",},
+    {"name":"obj_piece3","order":2,"path":"objects/obj_piece3/obj_piece3.yy",},
+    {"name":"obj_tiles","order":3,"path":"objects/obj_tiles/obj_tiles.yy",},
+    {"name":"Room2","order":1,"path":"rooms/Room2/Room2.yy",},
+    {"name":"spr_piece2_mask","order":1,"path":"sprites/spr_piece2_mask/spr_piece2_mask.yy",},
+    {"name":"spr_piece3_mask","order":2,"path":"sprites/spr_piece3_mask/spr_piece3_mask.yy",},
+  ],
+}
